@@ -6,7 +6,7 @@ Here is a detailed tutorial of using **Functional Java Library**
   
   > Here is described how to build sources and add to your project
 
-* Basic API and simple knowledges of functional programming: [read](..)
+* Basic API and simple knowledge of functional programming: [read](..)
 
   > After the library is connected, it can be used in the project. 
   But if you have poor knowledge of functional programming, here will be described main concepts of it:
@@ -14,3 +14,7 @@ Here is a detailed tutorial of using **Functional Java Library**
   \
   \
   > Also here will be described **safe context** in the meaning of Java.
+
+* Structure **Functor**. What is it and how to use it? [read](..)
+
+  > ...
