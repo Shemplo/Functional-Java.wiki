@@ -2,7 +2,7 @@ Here is a detailed tutorial of using **Functional Java Library**
 
 ***
 
-* Installation and adding library to a project: [read](..)
+* Installation and adding library to a project: [read](https://github.com/Shemplo/Functional-Java/wiki/Installation-and-adding-library-to-a-project)
   
   > Here is described how to build sources and add to your project
 
