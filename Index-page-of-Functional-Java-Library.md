@@ -1,1 +1,0 @@
-Here is a detailed tutorial of using Functional Java Library
